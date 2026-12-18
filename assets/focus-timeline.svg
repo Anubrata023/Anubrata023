@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" width="880" height="310" fill="none">
+  <defs>
+    <style>
+      .card { fill: #0d1117; stroke: #27223a; stroke-width: 1.5; }
+      .node-bg { fill: #7c3aed; stroke: #a78bfa; stroke-width: 1.5; }
+      .node-text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #ffffff; text-anchor: middle; dominant-baseline: central; letter-spacing: 0.4px; }
+      .role { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #f3f4f6; }
+      .tag { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #a78bfa; }
+      .desc { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; fill: #9ca3af; }
+    </style>
+  </defs>
+
+  <!-- Vertical timeline line -->
+  <line x1="30" y1="50" x2="30" y2="255" stroke="#4c1d95" stroke-width="2"/>
+
+  <!-- Item 1 -->
+  <circle class="node-bg" cx="30" cy="50" r="22"/>
+  <text class="node-text" x="30" y="50">NOW</text>
+  <rect class="card" x="74" y="8" width="804" height="86" rx="12"/>
+  <text class="role" x="96" y="34">Building Projects &amp; Hackathons</text>
+  <text class="tag" x="96" y="54">Real-World Prototypes &amp; Problem Solving</text>
+  <text class="desc" x="96" y="76">Turning random ideas into working software &amp; hardware — learning fast from every build and hackathon sprint.</text>
+
+  <!-- Item 2 -->
+  <circle class="node-bg" cx="30" cy="153" r="22"/>
+  <text class="node-text" x="30" y="153">LEARN</text>
+  <rect class="card" x="74" y="111" width="804" height="86" rx="12"/>
+  <text class="role" x="96" y="137">AI / ML &amp; Robotics Exploration</text>
+  <text class="tag" x="96" y="157">Deepening Core Foundations</text>
+  <text class="desc" x="96" y="179">Currently diving into Artificial Intelligence, Machine Learning, Robotics, and advanced DSA concepts.</text>
+
+  <!-- Item 3 -->
+  <circle class="node-bg" cx="30" cy="256" r="22"/>
+  <text class="node-text" x="30" y="256">OPEN</text>
+  <rect class="card" x="74" y="214" width="804" height="86" rx="12"/>
+  <text class="role" x="96" y="240">Collaboration &amp; Open Source</text>
+  <text class="tag" x="96" y="260">Ask me about C • C++ • Python • JavaScript • Robotics</text>
+  <text class="desc" x="96" y="282">Looking to collaborate on open-source software, AI/ML apps, robotics projects, and hackathon teams.</text>
+</svg>

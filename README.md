@@ -1,30 +1,64 @@
-# 💫 About Me:
-Hi there👋, I'm Anubrata  <br>A passionate developer exploring AI/ML 🤖, Robotics ⚙️, and Web Development 🌐  <br>I love building real-world projects and solving problems through code 💡<br><br><br>🔭 I’m currently working on  <br>Building projects and participating in hackathons <br><br>👯 I’m looking to collaborate on  <br>Open-source projects, AI/ML applications, robotics, and hackathons  <br><br>🤝 I’m looking for help with  <br>AI/ML concepts, advanced DSA, and real-world problem solving  <br><br>🌱 I’m currently learning  <br>Artificial Intelligence & Machine Learning and robotics  <br><br>💬 Ask me about  <br>C, C++, Python, JavaScript, robotics, and hackathons  <br><br>⚡ Fun fact  <br>I enjoy turning random ideas into working projects — sometimes they fail, but they always teach me something new 🚀<br><br>### 
+<p align="center">
+  <img src="./assets/banner.jpg" alt="Cosmic plasma wave banner" width="100%" />
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/anubrata-paul-51977b381?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+    <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:anubratapaul23@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://instagram.com/_un_1nstalled">
+    <img src="https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://github.com/Anubrata023">
+    <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_un_1nstalled) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anubrata-paul-51977b381?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anubratapaul23@gmail.com) 
+> **Hey there! I'm Anubrata 👋**
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Anubrata023&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Anubrata023&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Anubrata023&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<table>
+  <tr>
+    <td width="66%" valign="top">
+      <br />
+      <b>AI/ML, Robotics &amp; Web Developer</b>
+      <br /><br />
+      I'm a developer passionate about exploring <b>Artificial Intelligence &amp; Machine Learning</b>, <b>Robotics</b>, and <b>Web Development</b> — building real-world projects and solving hard problems through code.
+      <br /><br />
+      Currently, I'm shipping projects, competing in <b>hackathons</b>, and sharpening my foundations in <b>AI/ML</b>, <b>robotics</b>, and <b>advanced DSA</b>. I love turning random ideas into working prototypes — sometimes they fail, but they always teach me something new. 🚀
+      <br /><br />
+    </td>
+    <td width="34%" align="center" valign="middle">
+      <img src="./assets/pixel-cat.svg" alt="Purple pixel cat" width="210" />
+    </td>
+  </tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="./assets/divider.jpg" alt="" width="100%" height="14" />
+</p>
 
-<!--
-**Anubrata023/Anubrata023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Skills & Technologies
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="./assets/skills-grid.svg" alt="Skills and Technologies" width="100%" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+
+<p align="center">
+  <img src="./assets/focus-timeline.svg" alt="Current Focus Timeline" width="100%" />
+</p>
+
+### GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Anubrata023&theme=dark&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&border_color=27223a&show_icons=true&include_all_commits=false&count_private=false" height="165" alt="Anubrata's GitHub Stats" />
+  <img src="https://nirzak-streak-stats.vercel.app/?user=Anubrata023&theme=dark&background=0d1117&border=27223a&stroke=27223a&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideNums=f3f4f6&currStreakNum=f3f4f6&sideLabels=9ca3af&dates=9ca3af" height="165" alt="Anubrata's Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anubrata023&theme=dark&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&border_color=27223a&include_all_commits=false&count_private=false&layout=compact" height="165" alt="Anubrata's Top Languages" />
+</p>
