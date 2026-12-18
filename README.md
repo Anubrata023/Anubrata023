@@ -55,10 +55,11 @@
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anubrata023&theme=dark&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&border_color=27223a&show_icons=true&include_all_commits=false&count_private=false" height="165" alt="Anubrata's GitHub Stats" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Anubrata023&theme=dark&background=0d1117&border=27223a&stroke=27223a&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideNums=f3f4f6&currStreakNum=f3f4f6&sideLabels=9ca3af&dates=9ca3af" height="165" alt="Anubrata's Streak Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Anubrata023&theme=dark&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&border_color=27223a&show_icons=true&include_all_commits=false&count_private=false" height="155" alt="Anubrata's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=Anubrata023&theme=dark&background=0d1117&border=27223a&stroke=27223a&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideNums=f3f4f6&currStreakNum=f3f4f6&sideLabels=9ca3af&dates=9ca3af" height="155" alt="Anubrata's Streak Stats" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anubrata023&theme=dark&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&border_color=27223a&include_all_commits=false&count_private=false&layout=compact" height="165" alt="Anubrata's Top Languages" />
+  <img src="./assets/purple-stars.png" height="165" alt="Purple chrome stars aesthetic card" />
 </p>
